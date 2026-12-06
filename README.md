@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0055-jump-game) |
 | [0611-valid-triangle-number](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0611-valid-triangle-number) |
 | [0680-valid-palindrome-ii](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0680-valid-palindrome-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0070-climbing-stairs) |
 | [0120-triangle](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/Chandan-kumar10/Leetcode-solution/tree/master/0152-maximum-product-subarray) |
